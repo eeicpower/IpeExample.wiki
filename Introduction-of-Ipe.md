@@ -194,7 +194,7 @@ TeXインストーラ3(w32tex)と相性が悪い問題があり，コンパイ�
 - [公式GitHub](https://github.com/otfried/ipe)
 - [公式Wiki](https://github.com/otfried/ipe-wiki/wiki)
 
-##日本語
+## 日本語
 - [マニュアル(サイト)](http://simtec.jp/Ipe7manual.html)
 - [Ipeでブロック図を書く](http://ossyaritoori.hatenablog.com/entry/2018/01/26/IPE%E3%81%A7%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E7%B7%9A%E5%9B%B3%E3%82%92%E6%9B%B8%E3%81%8F)
 - [PDFの図をIpeで編集](http://ossyaritoori.hatenablog.com/entry/2018/01/29/PDF%E3%81%AE%E5%9B%B3%E3%82%92IPE%E3%81%A7%E7%B7%A8%E9%9B%86)
