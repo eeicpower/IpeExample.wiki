@@ -80,6 +80,8 @@ shortcuts.delete_page = "Ctrl+D"
 
 `prefs.external_editor = "C:\\Program Files (x86)\\TeXstudio\\texstudio.exe %s"`
 
+外部エディタをVS Codeにすると入力対象のtexファイルを保存できず，使えないので，TeXstudioを推奨する
+
 # 日本語入力について
 pdfLaTeX(Ipeの標準のLaTeXコンパイラ)において日本語を入力したい場合はプリアンブルに以下を追加
 
