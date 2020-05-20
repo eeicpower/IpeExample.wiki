@@ -12,7 +12,7 @@ Ipeはpdfなどベクターの図を作成できるフリーのドローソフ�
 [Ipe official page](http://ipe.otfried.org/)から最新版を自分のOS(Windows/macOS/Linux)に合わせてダウンロード。
 Download latest version for your own OS (Windows/macOS/Linux) from [Ipe official page](http://ipe.otfried.org/).
 
-[研究室 Github の Ipe リポジトリ](https://github.com/HoriFujimotoLab/Ipe)（private）をクローンすると，スライドのテンプレートや便利な ipelets を得られる．
+[研究室 Github の Ipe リポジトリ](https://github.com/eeicpower/IpeExample)をクローンすると，スライドのテンプレートや便利な ipelets を得られる．
 なお ipelets を使いたい場合は Ipe 本体のフォルダに置くこと（例: ipe.exe が C:\ipe-7.2.9\bin にあるなら C:\ipe-7.2.9\ipelets にカスタマイズされた ipelets を置く）．
 
 PC内の好きな場所に置く(例:WindowsならCドライブ直下やProgram Filesの中など)
